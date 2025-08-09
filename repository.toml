@@ -1,0 +1,37 @@
+[repository]
+name = "jasper-erp"
+managed_by_uv = false
+changelog = "CHANGELOG.md"
+version = "version.txt"
+compose = "docker-compose.yml"
+
+[repository.towncrier]
+section = "Project"
+settings = "towncrier.toml"
+
+[backend]
+path = "backend"
+
+[backend.package]
+name = "deximer.jasper"
+path = "backend"
+changelog = "backend/CHANGELOG.md"
+towncrier_settings = "backend/pyproject.toml"
+base_package = "Products.CMFPlone"
+publish = false
+
+[frontend]
+path = "frontend"
+
+[frontend.package]
+name = "jasper-volto"
+path = "frontend/packages/jasper-volto"
+changelog = "frontend/packages/jasper-volto/CHANGELOG.md"
+towncrier_settings = "frontend/packages/jasper-volto/towncrier.toml"
+base_package = "@plone/volto"
+publish = false
+
+[cookieplone]
+template = "project"
+template_version = "2884115320137e407dec222301a5b155de2ba04f"
+generated_date = "2025-08-09 14:42:55"
